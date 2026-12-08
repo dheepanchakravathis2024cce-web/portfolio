@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dheepan Chakravarthi S — Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Dheepan Chakravarthi S — B.E. CCE student at Sri Eshwar College of Engineering and MERN Stack Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Dheepan Chakravarthi S Home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-name">Dheepan<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.E. CCE Undergraduate &bull; MERN Stack Developer</span>
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Dheepan Chakravarthi S</span>
+          </h1>
+          <p class="hero-subtitle">
+            Full-stack developer building scalable web applications with MongoDB, Express.js, React.js, and Node.js. Passionate about clean architecture, real-time interactive systems, and problem-solving.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="https://github.com/dheepanchakravathis2024cce-web" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/dheepan-chakravathi-s-cce-a29534342/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">100+</span>
+              <span class="metric-label">LeetCode Solved</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">1488</span>
+              <span class="metric-label">Max LeetCode Rating</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">3+</span>
+              <span class="metric-label">Full-Stack Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Developer Profile Summary">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">dheepan.profile.json</span>
+            </div>
+            <pre class="code-body"><code>{
+  <span class="key">"name"</span>: <span class="str">"Dheepan Chakravarthi S"</span>,
+  <span class="key">"degree"</span>: <span class="str">"B.E. CCE (2024–2028)"</span>,
+  <span class="key">"college"</span>: <span class="str">"Sri Eshwar College of Engineering"</span>,
+  <span class="key">"role"</span>: <span class="str">"MERN Stack Developer"</span>,
+  <span class="key">"stack"</span>: [
+    <span class="str">"MongoDB"</span>, <span class="str">"Express.js"</span>,
+    <span class="str">"React.js"</span>, <span class="str">"Node.js"</span>
+  ],
+  <span class="key">"languages"</span>: [<span class="str">"Python"</span>, <span class="str">"C++"</span>, <span class="str">"Java"</span>, <span class="str">"JS"</span>],
+  <span class="key">"openTo"</span>: <span class="str">"Internships &amp; Software Roles"</span>
+}</code></pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Background</span>
+          <h2 class="section-title">About &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am pursuing a <strong>B.E. in Computer and Communication Engineering (CCE)</strong> at
+              <strong>Sri Eshwar College of Engineering</strong> (2024–2028). With hands-on industry experience
+              as a MERN Stack Intern at AptitudeGuru, I focus on building responsive user interfaces, RESTful APIs,
+              and scalable backend services.
+            </p>
+            <p>
+              Beyond full-stack engineering, I actively strengthen my algorithmic thinking through Data Structures &amp;
+              Algorithms on LeetCode (100+ problems solved, Max Rating 1488) and explore AI-integrated web applications.
+            </p>
+            <div class="quick-info-list">
+              <div class="quick-info">
+                <span class="info-label">Phone</span>
+                <a href="tel:+919994188618" class="info-value">+91 9994188618</a>
+              </div>
+              <div class="quick-info">
+                <span class="info-label">Email</span>
+                <a href="mailto:dheepanchakravathi.s2024cce@sece.ac.in" class="info-value">dheepanchakravathi.s2024cce@sece.ac.in</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline reveal">
+            <h3 class="timeline-heading">Education</h3>
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content card">
+                <div class="timeline-top">
+                  <h4>Sri Eshwar College of Engineering</h4>
+                  <span class="badge">2024–2028</span>
+                </div>
+                <p class="timeline-degree">B.E. CCE</p>
+                <p class="timeline-score">CGPA: <strong>6.945</strong> (up to 4th sem)</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content card">
+                <div class="timeline-top">
+                  <h4>Kumutha Matric Higher Secondary School</h4>
+                  <span class="badge">2023–2024</span>
+                </div>
+                <p class="timeline-degree">HSC</p>
+                <p class="timeline-score">Score: <strong>76.6%</strong></p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content card">
+                <div class="timeline-top">
+                  <h4>Veveaham Prime Academy</h4>
+                  <span class="badge">2021–2022</span>
+                </div>
+                <p class="timeline-degree">SSLC</p>
+                <p class="timeline-score">Score: <strong>83.5%</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Work History</span>
+          <h2 class="section-title">Internship Experience</h2>
+        </div>
+
+        <article class="card experience-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">MERN Stack Intern</h3>
+              <p class="exp-company">AptitudeGuru</p>
+            </div>
+            <span class="badge badge-accent">2025</span>
+          </div>
+          <p class="exp-desc">
+            Built and developed full-stack web applications using the MERN stack (MongoDB, Express.js, React.js, and Node.js),
+            implementing responsive user interfaces, RESTful APIs, and database integration. Collaborated on real-world projects,
+            optimized application performance, and gained hands-on experience in end-to-end web development and deployment.
+          </p>
+          <div class="tech-tags" aria-label="Internship Tech Stack">
+            <span class="tag">MongoDB</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-kicker">Selected Work</span>
+            <h2 class="section-title">Projects</h2>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (3)</button>
+            <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI-Integrated</button>
+            <button class="filter-btn" data-filter="ecommerce" role="tab" aria-selected="false">E-Commerce</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: E-Commerce for Clothing (2026) -->
+          <article class="card project-card reveal" data-category="fullstack ecommerce">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </span>
+              <span class="badge badge-accent">2026</span>
+            </div>
+            <h3 class="project-title">E-Commerce for Clothing</h3>
+            <p class="project-desc">
+              Developed a full-stack e-commerce clothing store that streamlines clothing inventory management,
+              customer interactions, and order processing through a user-friendly web interface. Implemented secure
+              authentication, CRUD operations, and real-time product management to enhance shopping efficiency.
+              Integrated responsive frontend components with scalable backend services and optimized database
+              interactions to provide a seamless user experience.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">React Router</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Vite</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </article>
+
+          <!-- Project 2: Hotel Room Booking System (2025) -->
+          <article class="card project-card reveal" data-category="fullstack ai">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                  <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"></path>
+                </svg>
+              </span>
+              <span class="badge">2025</span>
+            </div>
+            <h3 class="project-title">Hotel Room Booking System</h3>
+            <p class="project-desc">
+              Developed a full-stack hotel room booking system that streamlines room management, customer reservations,
+              and booking operations through a user-friendly web interface. Implemented secure authentication, CRUD
+              operations, and real-time booking management to enhance operational efficiency. Integrated responsive
+              frontend components with scalable backend services and optimized database interactions to provide a
+              seamless user experience.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">AI Integration</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Chat-Bot Application (2025) -->
+          <article class="card project-card reveal" data-category="fullstack ai">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </span>
+              <span class="badge">2025</span>
+            </div>
+            <h3 class="project-title">Chat-Bot Application</h3>
+            <p class="project-desc">
+              Developed an AI-powered chatbot application that enables users to interact with an intelligent
+              conversational system through a user-friendly web interface. Implemented real-time message processing,
+              dynamic responses, and chat history management to enhance user interaction and accessibility.
+              Integrated responsive frontend components with scalable backend services to provide a seamless and
+              interactive conversational experience.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">ReactJS</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">JWT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Technical Toolkit</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <h3>Languages</h3>
+            <div class="tech-tags">
+              <span class="tag tag-lg">Python</span>
+              <span class="tag tag-lg">C</span>
+              <span class="tag tag-lg">C++</span>
+              <span class="tag tag-lg">Java</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <h3>Web Technologies</h3>
+            <div class="tech-tags">
+              <span class="tag tag-lg">HTML</span>
+              <span class="tag tag-lg">CSS</span>
+              <span class="tag tag-lg">JavaScript</span>
+              <span class="tag tag-lg">React.js</span>
+              <span class="tag tag-lg">Node.js</span>
+              <span class="tag tag-lg">Express.js</span>
+              <span class="tag tag-lg">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <h3>Databases</h3>
+            <div class="tech-tags">
+              <span class="tag tag-lg">MongoDB</span>
+              <span class="tag tag-lg">MySQL</span>
+              <span class="tag tag-lg">PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="card skill-card reveal">
+            <h3>Core Computer Science</h3>
+            <div class="tech-tags">
+              <span class="tag tag-lg">DSA</span>
+              <span class="tag tag-lg">OOPS</span>
+              <span class="tag tag-lg">REST API</span>
+              <span class="tag tag-lg">JWT Auth</span>
+            </div>
+          </div>
+
+          <div class="card skill-card skill-card-wide reveal">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="tech-tags">
+              <span class="tag tag-lg">GitHub</span>
+              <span class="tag tag-lg">Git</span>
+              <span class="tag tag-lg">Figma</span>
+              <span class="tag tag-lg">Postman</span>
+              <span class="tag tag-lg">Vite</span>
+              <span class="tag tag-lg">Gemini</span>
+              <span class="tag tag-lg">Claude</span>
+              <span class="tag tag-lg">Antigravity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Recognition &amp; Credentials</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <!-- Achievements -->
+          <div class="reveal">
+            <h3 class="subsection-title">Achievements</h3>
+            <div class="stack-list">
+              <article class="card highlight-card">
+                <div class="card-row">
+                  <h4>Agentverse Hackathon</h4>
+                  <span class="badge badge-accent">2025</span>
+                </div>
+                <p>
+                  Recognized among the top-performing teams for developing and presenting an innovative solution.
+                </p>
+              </article>
+
+              <article class="card highlight-card">
+                <div class="card-row">
+                  <h4>LeetCode Competitive Programming</h4>
+                  <span class="badge">DSA</span>
+                </div>
+                <div class="leetcode-stats">
+                  <div class="lc-stat">
+                    <span class="lc-num">100+</span>
+                    <span class="lc-lbl">Problems Solved</span>
+                  </div>
+                  <div class="lc-stat">
+                    <span class="lc-num">1488</span>
+                    <span class="lc-lbl">Max Rating</span>
+                  </div>
+                  <div class="lc-stat">
+                    <span class="lc-num">364,728</span>
+                    <span class="lc-lbl">Global Rank</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="reveal">
+            <h3 class="subsection-title">Certifications</h3>
+            <div class="cert-grid">
+              <article class="card cert-card">
+                <div class="card-row">
+                  <h4>Data Structures</h4>
+                  <span class="badge">2024</span>
+                </div>
+                <p class="cert-issuer">Udemy</p>
+              </article>
+
+              <article class="card cert-card">
+                <div class="card-row">
+                  <h4>Java Programming</h4>
+                  <span class="badge">2025</span>
+                </div>
+                <p class="cert-issuer">Udemy</p>
+              </article>
+
+              <article class="card cert-card">
+                <div class="card-row">
+                  <h4>Python</h4>
+                  <span class="badge">2025</span>
+                </div>
+                <p class="cert-issuer">Infosys</p>
+              </article>
+
+              <article class="card cert-card">
+                <div class="card-row">
+                  <h4>SQL</h4>
+                  <span class="badge">2025</span>
+                </div>
+                <p class="cert-issuer">HackerRank</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card reveal">
+            <h3>Contact Details</h3>
+            <p class="contact-intro">
+              Open to software engineering internships, full-stack MERN projects, and hackathon collaborations. Feel free to reach out directly.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-action-row">
+                  <a href="mailto:dheepanchakravathi.s2024cce@sece.ac.in" class="contact-link">
+                    dheepanchakravathi.s2024cce@sece.ac.in
+                  </a>
+                  <button type="button" class="copy-btn" data-copy="dheepanchakravathi.s2024cce@sece.ac.in" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                <div class="contact-action-row">
+                  <a href="tel:+919994188618" class="contact-link">+91 9994188618</a>
+                  <button type="button" class="copy-btn" data-copy="+91 9994188618" aria-label="Copy phone number">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Profiles</span>
+                <div class="profile-links">
+                  <a href="https://github.com/dheepanchakravathis2024cce-web" target="_blank" rel="noopener noreferrer" class="tag tag-link">GitHub &nearr;</a>
+                  <a href="https://www.linkedin.com/in/dheepan-chakravathi-s-cce-a29534342/" target="_blank" rel="noopener noreferrer" class="tag tag-link">LinkedIn &nearr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Recruiter or Collaborator" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Internship / Project Opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Dheepan, I'd love to connect regarding..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Compose Email</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Dheepan Chakravarthi S. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
